@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+
+# Local databases and private data
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+
+# OS noise
+.DS_Store
+
+# Local exports (import/export round-trip artifacts)
+*.csv
+*.json
+!tests/**/*.csv
+!tests/**/*.json

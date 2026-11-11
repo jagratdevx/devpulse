@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devpulse"
+version = "0.1.0"
+description = "DevPulse - a local-first developer productivity tracker with CLI, analytics and web dashboard."
+readme = "README.md"
+requires-python = ">=3.14"
+license = "MIT"
+license-files = []
+authors = [{ name = "Jagrat Agrawal" }]
+keywords = ["productivity", "time-tracking", "developer-tools", "analytics"]
+# Runtime dependencies are intentionally empty: DevPulse is stdlib-only.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+devpulse = "devpulse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
