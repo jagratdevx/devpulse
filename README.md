@@ -26,6 +26,7 @@ no accounts, no telemetry, no external dependencies at runtime.
 ## Quick start
 
 ```bash
+git clone git@github.com:jagratdevx/devpulse.git
 cd devpulse
 
 # 1. Create a virtual environment (any Python >= 3.14 works)

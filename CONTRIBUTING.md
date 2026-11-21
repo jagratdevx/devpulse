@@ -6,7 +6,7 @@ development workflow, coding standards and quality gates.
 ## Getting set up
 
 ```bash
-git clone <repository-url> && cd <repository>/devpulse
+git clone <repository-url> && cd devpulse
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 pytest            # verify everything works before you start
